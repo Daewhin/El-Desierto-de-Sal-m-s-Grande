@@ -1,0 +1,59 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.tarjeta-turistica {
+    max-width: 400px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+.tarjeta-imagen {
+    margin: 0;
+}
+
+.tarjeta-imagen img {
+    width: 100%;
+    display: block;
+}
+figcaption {
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #4a4a4a;
+    padding: 8px;
+}
+.tarjeta-contenido {
+    padding: 20px;
+}
+
+.tarjeta-contenido h2 {
+    margin-top: 0;
+    color: #1e2a38;
+}
+
+.tarjeta-contenido p {
+    color: #555555;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+.tarjeta-boton {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #059669;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.tarjeta-boton:hover {
+    background-color: #047857;
+}
